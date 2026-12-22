@@ -1,0 +1,22 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Neighbourhood Grocery Store Application - MT2 Lab Examination (Set I)",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "grocery",
+    "rest-api",
+    "mt2"
+  ],
+  "author": "Aniket Sangal",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
